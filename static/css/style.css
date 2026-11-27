@@ -1,0 +1,589 @@
+
+:root {
+    --emerald: #064E3B;
+    --emerald-dark: #03382C;
+    --emerald-light: #0F6B50;
+    --ivory: #FFF9ED;
+    --ivory-dark: #F3EBDD;
+    --gold: #C6A15B;
+    --gold-light: #E1C98F;
+    --text: #254438;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--ivory);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* OPENING COVER */
+
+.cover-screen {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at top, var(--emerald-light), transparent 60%),
+        linear-gradient(135deg, var(--emerald-dark), var(--emerald));
+}
+
+.cover-card {
+    width: 100%;
+    max-width: 520px;
+    padding: 12px;
+    background: var(--ivory);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.cover-border {
+    border: 2px solid var(--gold);
+    outline: 1px solid var(--gold);
+    outline-offset: -9px;
+    padding: 65px 25px;
+    text-align: center;
+}
+
+.cover-top-decoration,
+.cover-bottom-decoration {
+    color: var(--gold);
+    font-size: 25px;
+    letter-spacing: 12px;
+}
+
+.cover-top-decoration {
+    margin-bottom: 35px;
+}
+
+.cover-bottom-decoration {
+    margin-top: 35px;
+}
+
+.bismillah {
+    font-family: 'Amiri', serif;
+    font-size: 27px;
+    color: var(--emerald);
+    margin-bottom: 30px;
+}
+
+.cover-small {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 10px;
+    margin-bottom: 25px;
+}
+
+.cover-message {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    line-height: 1.7;
+    color: var(--text);
+}
+
+.cover-names {
+    font-size: clamp(40px, 9vw, 65px);
+    font-weight: 500;
+    color: var(--emerald);
+    margin: 25px 0;
+}
+
+.cover-names span,
+.hero-title span {
+    color: var(--gold);
+    font-style: italic;
+}
+
+.cover-divider,
+.gold-divider {
+    color: var(--gold);
+    font-size: 23px;
+    margin: 20px 0;
+}
+
+.cover-date {
+    color: var(--emerald);
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cover-venue {
+    color: var(--gold);
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.open-button {
+    margin-top: 35px;
+    padding: 15px 30px;
+    background: var(--emerald);
+    color: var(--ivory);
+    border: 1px solid var(--gold);
+    letter-spacing: 3px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.open-button:hover {
+    background: var(--gold);
+    color: var(--emerald-dark);
+}
+
+/* MAIN INVITATION */
+
+.invitation-content {
+    display: none;
+}
+
+.invitation-content.show {
+    display: block;
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HERO */
+
+.hero-section {
+    min-height: 600px;
+    padding: 110px 20px;
+    text-align: center;
+    background: linear-gradient(
+        rgba(3, 56, 44, 0.94),
+        rgba(6, 78, 59, 0.96)
+    );
+    color: var(--ivory);
+}
+
+.hero-bismillah {
+    font-family: 'Amiri', serif;
+    font-size: 28px;
+    color: var(--gold-light);
+    margin-bottom: 35px;
+}
+
+.hero-description {
+    letter-spacing: 4px;
+    font-size: 11px;
+    color: var(--gold-light);
+    margin-bottom: 20px;
+}
+
+.hero-title {
+    font-size: clamp(55px, 10vw, 90px);
+    font-weight: 400;
+}
+
+.wedding-date {
+    font-size: 12px;
+    line-height: 2;
+    letter-spacing: 3px;
+    color: var(--ivory);
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+    padding: 75px 20px;
+    text-align: center;
+    background: var(--ivory);
+}
+
+.countdown-section h2 {
+    color: var(--emerald);
+    font-size: 28px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.countdown-box {
+    width: 105px;
+    padding: 25px 10px;
+    background: var(--emerald);
+    color: var(--ivory);
+    border: 1px solid var(--gold);
+}
+
+.countdown-box span {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    color: var(--gold-light);
+}
+
+.countdown-box small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 8px;
+}
+
+/* FAMILY DETAILS */
+
+.people-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: var(--ivory-dark);
+}
+
+.people-section > h2 {
+    color: var(--emerald);
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-bottom: 45px;
+}
+
+.person-card {
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 40px 25px;
+    background: var(--ivory);
+    border: 1px solid var(--gold);
+}
+
+.person-label {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.person-card h2 {
+    color: var(--emerald);
+    font-size: 48px;
+    font-weight: 500;
+}
+
+.person-divider {
+    color: var(--gold);
+    font-size: 22px;
+    margin: 15px;
+}
+
+.parent-details {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: var(--emerald-dark);
+    margin-bottom: 12px;
+}
+
+.person-address {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+.couple-symbol {
+    color: var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    margin: 20px;
+}
+
+/* COUPLE PHOTO */
+
+.photo-section {
+    padding: 85px 20px;
+    text-align: center;
+    background: var(--ivory);
+}
+
+.photo-section h2 {
+    font-size: 30px;
+    color: var(--emerald);
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.photo-frame {
+    position: relative;
+    max-width: 450px;
+    margin: auto;
+    padding: 13px;
+    border: 2px solid var(--gold);
+    background: var(--ivory-dark);
+}
+
+.photo-frame-inner {
+    overflow: hidden;
+    border: 1px solid var(--gold);
+}
+
+.couple-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+}
+
+.photo-corner {
+    position: absolute;
+    color: var(--gold);
+    font-size: 25px;
+}
+
+.top-left {
+    top: -12px;
+    left: -12px;
+}
+
+.top-right {
+    top: -12px;
+    right: -12px;
+}
+
+.bottom-left {
+    bottom: -12px;
+    left: -12px;
+}
+
+.bottom-right {
+    bottom: -12px;
+    right: -12px;
+}
+
+.photo-caption {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    font-style: italic;
+    color: var(--emerald);
+    margin-top: 25px;
+}
+
+/* MESSAGE */
+
+.message-section {
+    padding: 80px 20px;
+    background: var(--emerald);
+}
+
+.message-card {
+    max-width: 750px;
+    margin: auto;
+    padding: 55px 30px;
+    text-align: center;
+    background: var(--ivory);
+    border: 1px solid var(--gold);
+}
+
+.message-card h2 {
+    color: var(--emerald);
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.message-card p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+.message-highlight {
+    margin-top: 25px;
+    color: var(--gold) !important;
+    font-style: italic;
+}
+
+/* VENUE */
+
+.venue-section {
+    padding: 85px 20px;
+    text-align: center;
+    background: var(--ivory-dark);
+}
+
+.venue-section > h2 {
+    color: var(--emerald);
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-bottom: 35px;
+}
+
+.venue-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 45px 25px;
+    background: var(--ivory);
+    border: 1px solid var(--gold);
+}
+
+.venue-icon {
+    color: var(--gold);
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.venue-card h3 {
+    color: var(--emerald);
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.venue-location {
+    color: var(--text);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+.map-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 30px;
+    background: var(--emerald);
+    color: var(--ivory);
+    text-decoration: none;
+    border: 1px solid var(--gold);
+    letter-spacing: 2px;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.map-button:hover {
+    background: var(--gold);
+    color: var(--emerald-dark);
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 65px 20px;
+    text-align: center;
+    background: var(--emerald-dark);
+    color: var(--ivory);
+}
+
+.footer-star {
+    color: var(--gold);
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.footer p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gold-light);
+}
+
+.footer h2 {
+    font-size: 45px;
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.footer-line {
+    width: 100px;
+    height: 1px;
+    background: var(--gold);
+    margin: 25px auto;
+}
+
+/* MUSIC BUTTON */
+
+.music-button {
+    display: none;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1000;
+    padding: 13px 18px;
+    background: var(--emerald);
+    color: var(--ivory);
+    border: 1px solid var(--gold);
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .cover-border {
+        padding: 45px 15px;
+    }
+
+    .cover-names {
+        font-size: 45px;
+    }
+
+    .cover-message {
+        font-size: 18px;
+    }
+
+    .hero-section {
+        min-height: 500px;
+        padding: 90px 15px;
+    }
+
+    .hero-title {
+        font-size: 55px;
+    }
+
+    .countdown-container {
+        gap: 8px;
+    }
+
+    .countdown-box {
+        width: 75px;
+        padding: 18px 5px;
+    }
+
+    .countdown-box span {
+        font-size: 30px;
+    }
+
+    .countdown-box small {
+        font-size: 8px;
+    }
+
+    .person-card {
+        padding: 30px 15px;
+    }
+
+    .message-card {
+        padding: 40px 20px;
+    }
+
+    .music-button {
+        right: 12px;
+        bottom: 12px;
+    }
+}
